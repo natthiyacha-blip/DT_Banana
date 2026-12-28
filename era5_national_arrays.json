@@ -1,0 +1,54 @@
+{
+ "time": {
+  "dtype": "int64",
+  "shape": [
+   43824
+  ],
+  "sha256": "2f99141f29f7bbbaa49dcde9bde476945c94033b815cea7ccce0124590bc9a1d"
+ },
+ "lat": {
+  "dtype": "float64",
+  "shape": [
+   686
+  ],
+  "sha256": "1946aa4d40621ac7304322bf55326526844e14c2b760534d45df2871cde8fb26"
+ },
+ "lon": {
+  "dtype": "float64",
+  "shape": [
+   686
+  ],
+  "sha256": "8849d72f25838a0b2035bd7c427a4792c956a5b4f0c4646665ca0bdf8c046671"
+ },
+ "cell": {
+  "dtype": "int64",
+  "shape": [
+   686
+  ],
+  "sha256": "50eed71f25be1059e77eb2a972a1e405075c9b8bd7dbeb7bd64ea83db54fdb79"
+ },
+ "T": {
+  "dtype": "float32",
+  "shape": [
+   43824,
+   686
+  ],
+  "sha256": "6290966aaee8f9d645e8ce9beeeb8ad0a0c19bb064b0308fdb8f084e11856337"
+ },
+ "RH": {
+  "dtype": "float32",
+  "shape": [
+   43824,
+   686
+  ],
+  "sha256": "b9de18390cdda8db348344de1abda8c0637cfddd95703386e63f68d2cf9700d7"
+ },
+ "G": {
+  "dtype": "float32",
+  "shape": [
+   43824,
+   686
+  ],
+  "sha256": "8306605fef9fd960eac5f6ecf96c1f8bc2299ace781489e792ef3c77aafd0852"
+ }
+}
