@@ -1,8 +1,0 @@
-{
- "linear_daily_means_r2": 0.27785527215759387,
- "linear_plus_timing_r2": 0.2774274439161467,
- "boosting_daily_means_r2": 0.6122443754890357,
- "boosting_plus_timing_r2": 0.6112854738610245,
- "law_pot_r2_same_cells": 0.9747111242101774,
- "n": 26000
-}
