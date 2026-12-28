@@ -1,0 +1,54 @@
+{
+ "enum_3day_1.5h": {
+  "m1": {
+   "n": 200,
+   "exact": 1.0,
+   "max_excess_wh": 0.0,
+   "mean_excess_wh": 0.0,
+   "mean_opt_wh": 727.48
+  },
+  "m2": {
+   "n": 200,
+   "exact": 1.0,
+   "max_excess_wh": 0.0,
+   "mean_excess_wh": 0.0,
+   "mean_opt_wh": 727.48
+  }
+ },
+ "enum_2day_1h": {
+  "m1": {
+   "n": 200,
+   "exact": 1.0,
+   "max_excess_wh": 0.0,
+   "mean_excess_wh": 0.0,
+   "mean_opt_wh": 243.92
+  },
+  "m2": {
+   "n": 200,
+   "exact": 1.0,
+   "max_excess_wh": 0.0,
+   "mean_excess_wh": 0.0,
+   "mean_opt_wh": 243.92
+  }
+ },
+ "pareto": {
+  "n": 365,
+  "max_excess_wh": 0.0,
+  "min_excess_wh": 0.0,
+  "exact": 1.0,
+  "largest_front": 300,
+  "batches_with_capped_labels": 164
+ },
+ "overtake_m2": {
+  "pairs": 830200,
+  "max_lead_h": 0.00042236587353272625,
+  "blocks_max": 54,
+  "accumulated_bound_h": 0.022807757170767218
+ },
+ "overtake_m5": {
+  "pairs": 829816,
+  "max_lead_h": 5.737661474825018e-07,
+  "blocks_max": 54,
+  "accumulated_bound_h": 3.0983371964055095e-05
+ }
+}

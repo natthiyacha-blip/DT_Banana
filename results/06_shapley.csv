@@ -1,0 +1,61 @@
+site,ctrl,plant,source,wh,lo,hi,optimum
+KamphaengSaen,TE,two-pool,W,97.91,87.089,109.98,257.75
+KamphaengSaen,TE,two-pool,K,146.94,136.49,158.56,257.75
+KamphaengSaen,TE,two-pool,M,98.725,88.492,107.94,257.75
+KamphaengSaen,TE,two-pool,rule,0.014868,-0.003304,0.049559,257.75
+KamphaengSaen,TE,two-pool,total gap,343.59,325.46,361.76,257.75
+KamphaengSaen,CC,two-pool,W,6.649,5.7886,7.6082,257.75
+KamphaengSaen,CC,two-pool,K,3.1294,2.7196,3.5067,257.75
+KamphaengSaen,CC,two-pool,M,16.882,15.216,18.501,257.75
+KamphaengSaen,CC,two-pool,rule,188.19,178.39,197.68,257.75
+KamphaengSaen,CC,two-pool,total gap,214.86,205.88,223.52,257.75
+ChiangRai_CRRU,TE,two-pool,W,114.36,101.27,128.33,273.07
+ChiangRai_CRRU,TE,two-pool,K,139.58,129.39,148.75,273.07
+ChiangRai_CRRU,TE,two-pool,M,129.07,117.92,140.24,273.07
+ChiangRai_CRRU,TE,two-pool,rule,0.81498,0.27972,1.4949,273.07
+ChiangRai_CRRU,TE,two-pool,total gap,383.83,365.51,400.53,273.07
+ChiangRai_CRRU,CC,two-pool,W,8.8922,7.7917,9.8949,273.07
+ChiangRai_CRRU,CC,two-pool,K,3.6515,3.073,4.0973,273.07
+ChiangRai_CRRU,CC,two-pool,M,19.571,17.983,21.129,273.07
+ChiangRai_CRRU,CC,two-pool,rule,198.49,188.63,207.93,273.07
+ChiangRai_CRRU,CC,two-pool,total gap,230.6,220.67,239.74,273.07
+KamphaengSaen,TE,one-pool,W,54.25,,,267.88
+KamphaengSaen,TE,one-pool,K,153.88,,,267.88
+KamphaengSaen,TE,one-pool,M,109.16,,,267.88
+KamphaengSaen,TE,one-pool,S,450.53,,,267.88
+KamphaengSaen,TE,Page,W,72.531,,,276.6
+KamphaengSaen,TE,Page,K,166.42,,,276.6
+KamphaengSaen,TE,Page,M,47.589,,,276.6
+KamphaengSaen,TE,Page,S,125.81,,,276.6
+KamphaengSaen,TE,"Fick, constant D",W,8.8313,,,168.02
+KamphaengSaen,TE,"Fick, constant D",K,63.864,,,168.02
+KamphaengSaen,TE,"Fick, constant D",M,25.69,,,168.02
+KamphaengSaen,TE,"Fick, constant D",S,420.11,,,168.02
+KamphaengSaen,TE,"Fick, D(MR)",W,80.956,,,271.44
+KamphaengSaen,TE,"Fick, D(MR)",K,183.59,,,271.44
+KamphaengSaen,TE,"Fick, D(MR)",M,75.979,,,271.44
+KamphaengSaen,TE,"Fick, D(MR)",S,53.061,,,271.44
+KamphaengSaen,TE,"Fick, D(MR) + shrinkage",W,73.535,,,270.41
+KamphaengSaen,TE,"Fick, D(MR) + shrinkage",K,181.51,,,270.41
+KamphaengSaen,TE,"Fick, D(MR) + shrinkage",M,72.699,,,270.41
+KamphaengSaen,TE,"Fick, D(MR) + shrinkage",S,55.752,,,270.41
+ChiangRai_CRRU,TE,one-pool,W,50.853,,,287.99
+ChiangRai_CRRU,TE,one-pool,K,165.81,,,287.99
+ChiangRai_CRRU,TE,one-pool,M,122.62,,,287.99
+ChiangRai_CRRU,TE,one-pool,S,436.6,,,287.99
+ChiangRai_CRRU,TE,Page,W,85.694,,,295.06
+ChiangRai_CRRU,TE,Page,K,145.22,,,295.06
+ChiangRai_CRRU,TE,Page,M,76.098,,,295.06
+ChiangRai_CRRU,TE,Page,S,163.4,,,295.06
+ChiangRai_CRRU,TE,"Fick, constant D",W,20.912,,,173.78
+ChiangRai_CRRU,TE,"Fick, constant D",K,46.182,,,173.78
+ChiangRai_CRRU,TE,"Fick, constant D",M,35.363,,,173.78
+ChiangRai_CRRU,TE,"Fick, constant D",S,407.54,,,173.78
+ChiangRai_CRRU,TE,"Fick, D(MR)",W,88.894,,,295.82
+ChiangRai_CRRU,TE,"Fick, D(MR)",K,183.99,,,295.82
+ChiangRai_CRRU,TE,"Fick, D(MR)",M,111.02,,,295.82
+ChiangRai_CRRU,TE,"Fick, D(MR)",S,59.283,,,295.82
+ChiangRai_CRRU,TE,"Fick, D(MR) + shrinkage",W,84.887,,,292.43
+ChiangRai_CRRU,TE,"Fick, D(MR) + shrinkage",K,187.36,,,292.43
+ChiangRai_CRRU,TE,"Fick, D(MR) + shrinkage",M,111.61,,,292.43
+ChiangRai_CRRU,TE,"Fick, D(MR) + shrinkage",S,54.815,,,292.43

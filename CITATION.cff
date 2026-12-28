@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: If you use this code or data, please cite it as below.
+title: "Code and data for: Achievable electricity savings in intermittent solar drying: calendar constraints, refrigeration penalties and information limits"
+type: software
+authors:
+  - family-names: Sujinda
+    given-names: Narathip
+    orcid: https://orcid.org/0000-0002-6657-3261
+  - family-names: Saengsuwan
+    given-names: Thanapon
+    orcid: https://orcid.org/0000-0003-1283-5454
+version: "1.0"
+date-released: 2026-12-20
+license: MIT
+repository-code: https://github.com/natthiyacha-blip/DT_Banana
