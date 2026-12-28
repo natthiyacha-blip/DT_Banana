@@ -1,0 +1,171 @@
+site,plant,ctrl,know,dryer_save,extra_pct,d_nights,net_save_wh,net_save,done
+KamphaengSaen,one-pool,TE,-,30.728,77.063,1.066,-499.95,-15.86,100
+KamphaengSaen,one-pool,TE,W,31.309,76.073,1.0561,-485.36,-15.397,100
+KamphaengSaen,one-pool,TE,K,33.813,77.888,0.94389,-366.84,-11.637,100
+KamphaengSaen,one-pool,TE,M,31.319,78.713,1.1007,-520.88,-16.524,100
+KamphaengSaen,one-pool,TE,S,22.739,48.185,0.56601,-191.69,-6.0809,100
+KamphaengSaen,one-pool,TE,KW,34.28,77.063,0.94059,-358.83,-11.383,100
+KamphaengSaen,one-pool,TE,MW,31.893,78.713,1.1238,-532.77,-16.901,100
+KamphaengSaen,one-pool,TE,SW,22.441,45.71,0.51485,-154.19,-4.8914,100
+KamphaengSaen,one-pool,TE,KM,33.675,78.218,0.9835,-400.1,-12.692,100
+KamphaengSaen,one-pool,TE,KS,25.814,44.389,0.46535,-75.848,-2.4061,100
+KamphaengSaen,one-pool,TE,MS,21.433,32.343,0.34158,-27.142,-0.86102,100
+KamphaengSaen,one-pool,TE,KMW,34.136,77.558,0.96865,-382.93,-12.148,100
+KamphaengSaen,one-pool,TE,KSW,24.848,39.934,0.40594,-39.413,-1.2503,100
+KamphaengSaen,one-pool,TE,MSW,20.995,23.267,0.24752,43.073,1.3664,100
+KamphaengSaen,one-pool,TE,KMS,25.331,21.617,0.21617,117.94,3.7415,100
+KamphaengSaen,one-pool,TE,KMSW,23.328,0,0,267.88,8.498,100
+KamphaengSaen,one-pool,CC,-,4.2332,3.3003,0.033003,22.208,0.7045,100
+KamphaengSaen,Page,TE,-,28.692,45.38,0.5066,-135.75,-5.3792,100
+KamphaengSaen,Page,TE,W,29.599,40.429,0.45875,-88.944,-3.5245,100
+KamphaengSaen,Page,TE,K,32.244,35.149,0.36799,8.5132,0.33735,100
+KamphaengSaen,Page,TE,M,28.982,49.835,0.5462,-164.71,-6.5269,100
+KamphaengSaen,Page,TE,S,28.034,39.769,0.43729,-86.483,-3.427,100
+KamphaengSaen,Page,TE,KW,32.305,30.033,0.31023,55.292,2.191,100
+KamphaengSaen,Page,TE,MW,29.685,49.835,0.54125,-154.15,-6.1083,100
+KamphaengSaen,Page,TE,SW,28.504,34.653,0.38449,-39.823,-1.5781,100
+KamphaengSaen,Page,TE,KM,31.859,35.809,0.37129,2.2558,0.089389,100
+KamphaengSaen,Page,TE,KS,31.44,31.518,0.32838,32.64,1.2934,100
+KamphaengSaen,Page,TE,MS,28.822,33.993,0.36139,-18.353,-0.72727,100
+KamphaengSaen,Page,TE,KMW,31.942,34.653,0.35479,16.231,0.64318,100
+KamphaengSaen,Page,TE,KSW,31.335,23.927,0.24257,100.3,3.9747,100
+KamphaengSaen,Page,TE,MSW,28.498,26.403,0.27558,47.244,1.8721,100
+KamphaengSaen,Page,TE,KMS,31.289,21.947,0.22112,117.03,4.6375,100
+KamphaengSaen,Page,TE,KMSW,29.445,0,0,276.6,10.961,100
+KamphaengSaen,Page,CC,-,5.0264,0,0,47.218,1.8711,100
+KamphaengSaen,"Fick, constant D",TE,-,23.976,61.716,0.64686,-350.47,-20.649,100
+KamphaengSaen,"Fick, constant D",TE,W,25.104,64.686,0.67987,-369.01,-21.741,100
+KamphaengSaen,"Fick, constant D",TE,K,29.956,73.102,0.73102,-376.14,-22.161,100
+KamphaengSaen,"Fick, constant D",TE,M,25.849,63.201,0.67327,-358.55,-21.125,100
+KamphaengSaen,"Fick, constant D",TE,S,18.334,18.977,0.19802,-30.7,-1.8087,100
+KamphaengSaen,"Fick, constant D",TE,KW,31.102,74.587,0.74917,-382.68,-22.546,100
+KamphaengSaen,"Fick, constant D",TE,MW,26.598,64.686,0.69142,-367.85,-21.673,100
+KamphaengSaen,"Fick, constant D",TE,SW,18.477,18.152,0.18812,-21.781,-1.2833,100
+KamphaengSaen,"Fick, constant D",TE,KM,30.892,73.267,0.73267,-370.94,-21.855,100
+KamphaengSaen,"Fick, constant D",TE,KS,23.962,12.211,0.12376,67.919,4.0016,100
+KamphaengSaen,"Fick, constant D",TE,MS,18.766,16.502,0.17492,-9.2063,-0.54241,100
+KamphaengSaen,"Fick, constant D",TE,KMW,32.188,74.092,0.74257,-369.83,-21.79,100
+KamphaengSaen,"Fick, constant D",TE,KSW,23.788,9.0759,0.090759,93.109,5.4857,100
+KamphaengSaen,"Fick, constant D",TE,MSW,18.77,16.337,0.17327,-7.8564,-0.46288,100
+KamphaengSaen,"Fick, constant D",TE,KMS,24.579,6.2706,0.062706,121.06,7.1326,100
+KamphaengSaen,"Fick, constant D",TE,KMSW,24.119,0,0,168.02,9.8994,100
+KamphaengSaen,"Fick, constant D",CC,-,2.6829,0,0,18.69,1.1012,100
+KamphaengSaen,"Fick, D(MR)",TE,-,28.793,43.399,0.47855,-122.14,-5.0619,100
+KamphaengSaen,"Fick, D(MR)",TE,W,30.343,42.079,0.46535,-97.54,-4.0422,100
+KamphaengSaen,"Fick, D(MR)",TE,K,32.463,31.518,0.32508,33.863,1.4033,100
+KamphaengSaen,"Fick, D(MR)",TE,M,29.459,39.769,0.44884,-92.35,-3.8272,100
+KamphaengSaen,"Fick, D(MR)",TE,S,29.442,39.769,0.44059,-85.896,-3.5597,100
+KamphaengSaen,"Fick, D(MR)",TE,KW,33.257,24.257,0.24752,103.1,4.2726,100
+KamphaengSaen,"Fick, D(MR)",TE,MW,30.783,36.964,0.40429,-44.719,-1.8533,100
+KamphaengSaen,"Fick, D(MR)",TE,SW,29.901,36.469,0.38944,-40.817,-1.6915,100
+KamphaengSaen,"Fick, D(MR)",TE,KM,32.56,25.083,0.25578,90.186,3.7375,100
+KamphaengSaen,"Fick, D(MR)",TE,KS,32.34,33.168,0.34158,19.551,0.81024,100
+KamphaengSaen,"Fick, D(MR)",TE,MS,29.586,34.323,0.37789,-34.434,-1.427,100
+KamphaengSaen,"Fick, D(MR)",TE,KMW,33.841,18.317,0.18482,158.55,6.5707,100
+KamphaengSaen,"Fick, D(MR)",TE,KSW,31.407,20.957,0.20957,116.71,4.8366,100
+KamphaengSaen,"Fick, D(MR)",TE,MSW,29.584,29.538,0.30858,20.997,0.87014,100
+KamphaengSaen,"Fick, D(MR)",TE,KMS,32.607,24.422,0.24422,99.851,4.138,100
+KamphaengSaen,"Fick, D(MR)",TE,KMSW,29.979,0,0,271.44,11.249,100
+KamphaengSaen,"Fick, D(MR)",CC,-,4.8359,0,0,43.785,1.8146,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,-,29.056,43.069,0.467,-113.09,-4.7429,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,W,30.504,43.894,0.4769,-108.03,-4.5307,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,K,32.555,31.353,0.32013,35.774,1.5004,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,M,29.621,39.604,0.43564,-82.941,-3.4785,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,S,29.64,39.604,0.43399,-81.446,-3.4158,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,KW,33.591,26.073,0.26898,85.983,3.6061,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,MW,31.265,41.089,0.44884,-78.759,-3.3031,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,SW,30.209,35.809,0.38614,-38.061,-1.5963,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,KM,32.718,26.073,0.26403,82.122,3.4442,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,KS,32.661,33.333,0.34818,14.281,0.59892,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,MS,29.953,37.129,0.40099,-52.241,-2.191,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,KMW,34.134,19.637,0.19637,148.94,6.2465,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,KSW,31.725,21.782,0.21782,110.18,4.6209,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,MSW,29.847,30.198,0.31188,18.096,0.75893,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,KMS,32.745,25.083,0.25248,91.602,3.8418,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",TE,KMSW,30.16,0,0,270.41,11.341,100
+KamphaengSaen,"Fick, D(MR) + shrinkage",CC,-,4.8291,0,0,43.297,1.8159,100
+ChiangRai_CRRU,one-pool,TE,-,29.653,74.092,1.071,-487.88,-14.109,100
+ChiangRai_CRRU,one-pool,TE,W,30.496,74.587,1.1007,-501.15,-14.493,100
+ChiangRai_CRRU,one-pool,TE,K,33.131,77.888,0.96535,-360.12,-10.414,100
+ChiangRai_CRRU,one-pool,TE,M,30.076,76.073,1.1139,-516.94,-14.95,100
+ChiangRai_CRRU,one-pool,TE,S,22.893,51.815,0.62211,-212.89,-6.1568,100
+ChiangRai_CRRU,one-pool,TE,KW,33.262,75.743,0.9505,-346.61,-10.024,100
+ChiangRai_CRRU,one-pool,TE,MW,31.011,77.393,1.1419,-527.75,-15.262,100
+ChiangRai_CRRU,one-pool,TE,SW,23.625,50.99,0.61056,-194.55,-5.6262,100
+ChiangRai_CRRU,one-pool,TE,KM,33.254,78.878,1.0149,-398.19,-11.515,100
+ChiangRai_CRRU,one-pool,TE,KS,26.207,49.175,0.5264,-95.109,-2.7505,100
+ChiangRai_CRRU,one-pool,TE,MS,21.869,35.149,0.37294,-26.297,-0.7605,100
+ChiangRai_CRRU,one-pool,TE,KMW,33.399,76.733,0.99505,-380.55,-11.005,100
+ChiangRai_CRRU,one-pool,TE,KSW,25.675,45.05,0.47525,-60.794,-1.7581,100
+ChiangRai_CRRU,one-pool,TE,MSW,22.086,29.868,0.31518,22.606,0.65374,100
+ChiangRai_CRRU,one-pool,TE,KMS,25.341,25.083,0.25413,111.95,3.2375,100
+ChiangRai_CRRU,one-pool,TE,KMSW,23.15,0,0,287.99,8.3285,100
+ChiangRai_CRRU,one-pool,CC,-,3.5198,3.3003,0.033003,17.384,0.50275,100
+ChiangRai_CRRU,Page,TE,-,26.983,48.68,0.57426,-175.35,-6.1341,100
+ChiangRai_CRRU,Page,TE,W,28.295,45.875,0.52145,-119.29,-4.173,100
+ChiangRai_CRRU,Page,TE,K,31.508,46.535,0.4901,-60.388,-2.1125,100
+ChiangRai_CRRU,Page,TE,M,27.426,53.3,0.61716,-205.01,-7.1716,100
+ChiangRai_CRRU,Page,TE,S,26.446,41.914,0.4934,-116.32,-4.069,100
+ChiangRai_CRRU,Page,TE,KW,31.221,44.059,0.44719,-29.087,-1.0175,100
+ChiangRai_CRRU,Page,TE,MW,28.424,50.33,0.55941,-148.3,-5.1878,100
+ChiangRai_CRRU,Page,TE,SW,26.914,37.954,0.42739,-58.583,-2.0493,100
+ChiangRai_CRRU,Page,TE,KM,31.488,47.195,0.4835,-55.323,-1.9353,100
+ChiangRai_CRRU,Page,TE,KS,30.771,40.759,0.42574,-16.663,-0.58291,100
+ChiangRai_CRRU,Page,TE,MS,26.601,35.314,0.37459,-19.635,-0.68687,100
+ChiangRai_CRRU,Page,TE,KMW,30.816,47.525,0.47855,-58.429,-2.0439,100
+ChiangRai_CRRU,Page,TE,KSW,29.511,31.848,0.32508,50.602,1.7701,100
+ChiangRai_CRRU,Page,TE,MSW,26.596,27.393,0.28878,48.952,1.7124,100
+ChiangRai_CRRU,Page,TE,KMS,30.553,27.228,0.27558,101.18,3.5394,100
+ChiangRai_CRRU,Page,TE,KMSW,27.903,0,-0.0016502,295.06,10.322,100
+ChiangRai_CRRU,Page,CC,-,4.3855,0,0,46.167,1.615,100
+ChiangRai_CRRU,"Fick, constant D",TE,-,23.615,60.561,0.63201,-336.22,-18.888,100
+ChiangRai_CRRU,"Fick, constant D",TE,W,25.375,61.056,0.64356,-332.83,-18.698,100
+ChiangRai_CRRU,"Fick, constant D",TE,K,29.398,72.607,0.73267,-375.26,-21.082,100
+ChiangRai_CRRU,"Fick, constant D",TE,M,25.408,62.541,0.64686,-335.23,-18.833,100
+ChiangRai_CRRU,"Fick, constant D",TE,S,20.033,22.277,0.22772,-38.477,-2.1616,100
+ChiangRai_CRRU,"Fick, constant D",TE,KW,30.413,72.442,0.73597,-370.62,-20.821,100
+ChiangRai_CRRU,"Fick, constant D",TE,MW,26.32,61.386,0.64026,-323.41,-18.169,100
+ChiangRai_CRRU,"Fick, constant D",TE,SW,20.558,21.947,0.22442,-32.068,-1.8015,100
+ChiangRai_CRRU,"Fick, constant D",TE,KM,30.632,73.597,0.74257,-374.33,-21.029,100
+ChiangRai_CRRU,"Fick, constant D",TE,KS,24.52,14.356,0.14686,58.394,3.2805,100
+ChiangRai_CRRU,"Fick, constant D",TE,MS,19.974,17.327,0.17657,2.0248,0.11375,100
+ChiangRai_CRRU,"Fick, constant D",TE,KMW,31.351,74.092,0.74752,-373.13,-20.962,100
+ChiangRai_CRRU,"Fick, constant D",TE,KSW,24.126,11.056,0.11056,84.614,4.7535,100
+ChiangRai_CRRU,"Fick, constant D",TE,MSW,19.629,15.182,0.15512,16.713,0.93891,100
+ChiangRai_CRRU,"Fick, constant D",TE,KMS,25.442,8.4158,0.084158,115.18,6.4706,100
+ChiangRai_CRRU,"Fick, constant D",TE,KMSW,24.226,0,0,173.78,9.7629,100
+ChiangRai_CRRU,"Fick, constant D",CC,-,2.6149,0,0,18.757,1.0538,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,-,27.116,45.875,0.53135,-147.37,-5.3238,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,W,28.886,46.205,0.5099,-112.07,-4.0488,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,K,31.364,36.139,0.37624,20.238,0.7311,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,M,27.514,41.584,0.467,-91.804,-3.3165,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,S,27.133,40.594,0.45875,-89.101,-3.2189,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,KW,31.966,29.208,0.29868,88.449,3.1953,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,MW,29.527,41.254,0.45875,-64.587,-2.3333,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,SW,27.738,38.944,0.41749,-49.906,-1.8029,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,KM,31.947,30.693,0.30858,80.333,2.9021,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,KS,31.526,39.109,0.40429,-0.5396,-0.019494,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,MS,27.652,36.304,0.39109,-29.66,-1.0715,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,KMW,32.084,18.482,0.18482,180.75,6.5297,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,KSW,30.595,31.683,0.32178,55.922,2.0203,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,MSW,27.637,29.043,0.30363,40.15,1.4505,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,KMS,31.669,28.383,0.28548,95.97,3.467,100
+ChiangRai_CRRU,"Fick, D(MR)",TE,KMSW,28.883,0,0,295.82,10.687,100
+ChiangRai_CRRU,"Fick, D(MR)",CC,-,4.2867,0,0,43.904,1.5861,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,-,27.039,47.195,0.5264,-146.25,-5.344,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,W,28.877,47.855,0.5231,-124.93,-4.5648,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,K,31.54,37.789,0.38614,11.721,0.42829,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,M,27.632,41.419,0.4604,-87.416,-3.1942,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,S,27.568,43.069,0.47855,-102.59,-3.7486,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,KW,32.253,29.868,0.31023,79.69,2.9119,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,MW,29.903,42.409,0.4703,-72.246,-2.6399,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,SW,27.973,39.439,0.42574,-56.229,-2.0546,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,KM,32.09,29.703,0.30198,84.634,3.0925,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,KS,31.722,39.604,0.40759,-3.5941,-0.13133,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,MS,27.799,36.799,0.39439,-32.914,-1.2027,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,KMW,32.406,18.317,0.18317,182.9,6.6831,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,KSW,30.688,30.528,0.31023,63.785,2.3307,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,MSW,27.909,30.693,0.32178,26.294,0.96078,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,KMS,31.677,28.218,0.28713,92.322,3.3735,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",TE,KMSW,28.766,0,0,292.43,10.685,100
+ChiangRai_CRRU,"Fick, D(MR) + shrinkage",CC,-,4.2842,0,0,43.553,1.5914,100
